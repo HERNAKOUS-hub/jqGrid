@@ -2,7 +2,7 @@
 
 Demo con [free-jqgrid](https://github.com/free-jqgrid/jqGrid) que unifica en una sola tabla los clientes de cuatro sistemas que entregan formatos distintos, permite revisarlos y corregirlos, y los vuelve a exportar.
 
-**Videotutorial:** <ENLACE AL VÍDEO>
+**Videotutorial:** [Ver en Stream](https://tajamar365-my.sharepoint.com/:v:/r/personal/hernan_fernandez_tajamar365_com/_layouts/15/stream.aspx?id=%2Fpersonal%2Fhernan_fernandez_tajamar365_com%2FDocuments%2FJqGrid_Tecnico_completo.mp4&share=cQowIhNLk7k-TJ70D9fsI27lEgUBAYOD3paW6jMRY-3FTEUHzw&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0)
 
 ## El caso
 
